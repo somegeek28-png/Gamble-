@@ -46,6 +46,9 @@
 **/.yarn/cache
 **/.pnpm-store/
 **/*.tsbuild*
+**/dist/
+**/data/*.db
+**/data/*.db-*
 
 # Python
 **/__pycache__/
